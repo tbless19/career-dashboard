@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T19:46:23.870377+00:00",
+  "updated_at": "2026-12-15T20:01:50.405616+00:00",
   "jobs": {
     "tracked": 21,
     "submitted": 5,
@@ -24,11 +24,11 @@
     }
   },
   "outreach": {
-    "professors_contacted": 3,
+    "professors_contacted": 4,
     "recruiters_contacted": 0,
     "other_contacted": 0,
     "replies": 0,
-    "masters_inquiries": 0,
-    "phd_inquiries": 3
+    "masters_inquiries": 1,
+    "phd_inquiries": 4
   }
 }
