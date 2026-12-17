@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T22:17:44.542658+00:00",
+  "updated_at": "2026-12-17T00:16:45.063680+00:00",
   "jobs": {
-    "tracked": 22,
+    "tracked": 23,
     "submitted": 9,
     "feedback": 0,
     "interviews": 0,
     "offers": 0,
     "pipeline": {
-      "prepared": 3,
+      "prepared": 4,
       "shortlisted": 3,
       "blocked": 3,
       "hold": 1,
