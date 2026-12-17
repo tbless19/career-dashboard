@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T00:30:15.179942+00:00",
+  "updated_at": "2026-12-17T00:32:49.079789+00:00",
   "jobs": {
     "tracked": 23,
     "submitted": 9,
@@ -14,8 +14,8 @@
       "hold": 1,
       "closed": 2,
       "submitted": 9,
-      "submission_pending": 1,
-      "submission_uncertain": 1,
+      "submission_pending": 0,
+      "submission_uncertain": 2,
       "feedback": 0,
       "interview": 0,
       "offer": 0,
