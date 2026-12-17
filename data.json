@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T20:41:53.124789+00:00",
+  "updated_at": "2026-12-17T20:42:54.515296+00:00",
   "jobs": {
     "tracked": 23,
-    "submitted": 10,
+    "submitted": 11,
     "feedback": 0,
     "interviews": 0,
     "offers": 0,
@@ -13,8 +13,8 @@
       "blocked": 3,
       "hold": 1,
       "closed": 2,
-      "submitted": 9,
-      "submission_pending": 1,
+      "submitted": 10,
+      "submission_pending": 0,
       "submission_uncertain": 2,
       "feedback": 0,
       "interview": 0,
